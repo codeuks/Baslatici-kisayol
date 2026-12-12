@@ -136,13 +136,13 @@ Windows için küçük bir masaüstü aracı (Python + Tkinter). Hafif bir Dosya
 ### Çalıştırma
 
 ```bat
-py kısayol.py
+py kisayol.py
 ```
 
 veya
 
 ```bat
-python kısayol.py
+python kisayol.py
 ```
 
 ### Kod dosyaları nasıl çalışır
