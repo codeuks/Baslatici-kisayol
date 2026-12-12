@@ -43,13 +43,13 @@ Optional tools, only needed for the languages you want to run:
 ### Run
 
 ```bat
-py kisayol.py
+py baslatici-kisayol.py
 ```
 
 or
 
 ```bat
-python kisayol.py
+python baslatici-kisayol.py
 ```
 
 ### How code files are run
@@ -136,13 +136,13 @@ Windows için küçük bir masaüstü aracı (Python + Tkinter). Hafif bir Dosya
 ### Çalıştırma
 
 ```bat
-py kisayol.py
+py baslatici-kisayol.py
 ```
 
 veya
 
 ```bat
-python kisayol.py
+py baslatici-kisayol.py
 ```
 
 ### Kod dosyaları nasıl çalışır
