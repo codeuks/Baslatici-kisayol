@@ -43,13 +43,13 @@ Optional tools, only needed for the languages you want to run:
 ### Run
 
 ```bat
-py kısayol.py
+py kisayol.py
 ```
 
 or
 
 ```bat
-python kısayol.py
+python kisayol.py
 ```
 
 ### How code files are run
