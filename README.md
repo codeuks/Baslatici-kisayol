@@ -51,6 +51,12 @@ or
 ```bat
 python baslatici-kisayol.py
 ```
+### Install
+
+```bat
+Baslatici.exe
+```
+
 
 ### How code files are run
 
@@ -144,6 +150,13 @@ veya
 ```bat
 py baslatici-kisayol.py
 ```
+### Kur
+
+```bat
+Baslatici.exe
+```
+
+
 
 ### Kod dosyaları nasıl çalışır
 
